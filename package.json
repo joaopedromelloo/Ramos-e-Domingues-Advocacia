@@ -1,0 +1,28 @@
+
+{
+  "name": "jzf-chatbot-server",
+  "version": "3.0.0",
+  "description": "Servidor de API para o Chatbot de Atendimento.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "gateway": "node whatsapp-gateway.js",
+    "gateway:prod": "BACKEND_URL=https://chatbot-jzf.onrender.com node whatsapp-gateway.js",
+    "dev": "concurrently \"npm start\" \"npm run gateway\""
+  },
+  "author": "JZF Contabilidade",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.20.0",
+    "express": "^4.19.2",
+    "@wppconnect-team/wppconnect": "^1.37.5",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

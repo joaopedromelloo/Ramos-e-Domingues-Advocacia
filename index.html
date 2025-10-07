@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assistente Virtual | JZF Contabilidade</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 1. Adiciona o tradutor Babel. Ele precisa vir ANTES do seu script. -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    /* Estilo para simular o fundo do WhatsApp */
+    .whatsapp-bg {
+      background-color: #E5DDD5;
+      background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png');
+    }
+    body {
+        overscroll-behavior-y: contain;
+    }
+  </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gray-200 flex items-center justify-center min-h-screen">
+  <div id="root" class="w-full h-full sm:h-screen"></div>
+
+  <!-- 
+    IMPORTMAP LIMPO E CORRIGIDO:
+    Apenas as dependências REAIS para o frontend.
+  -->
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://esm.sh/react@18.3.1",
+      "react-dom/client": "https://esm.sh/react-dom@18.3.1/client"
+    }
+  }
+  </script>
+
+  <!-- 2. Altera o tipo do script para "text/babel" para que o tradutor saiba que precisa converter este arquivo. -->
+  <script type="text/babel" data-type="module" src="/index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
